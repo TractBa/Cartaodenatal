@@ -6,15 +6,64 @@
     <title>TRACT Contabilidade — Cartão Digital de Natal 3D</title>
     <meta
       name="description"
-      content="Cartão digital de Natal 3D interativo oficial da TRACT Contabilidade com envelope realista, vórtice natalino e mensagem especial."
+      content="Abra o envelope de Natal da TRACT Contabilidade e viva uma experiência natalina interativa em 3D com mensagem especial."
     />
+    <link rel="canonical" href="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/" />
+
+    <!-- Open Graph / WhatsApp / Facebook Social Share Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="TRACT Contabilidade" />
+    <meta property="og:url" content="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/" />
     <meta property="og:title" content="TRACT Contabilidade — Cartão Digital de Natal 3D" />
     <meta
       property="og:description"
-      content="Abra o cartão digital de Natal oficial da TRACT Contabilidade e viva uma experiência natalina em 3D."
+      content="Abra o envelope de Natal da TRACT Contabilidade e viva uma experiência natalina interativa em 3D com mensagem especial."
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/og-share.jpg" />
+    <meta property="og:image:secure_url" content="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/og-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Envelope vermelho de Natal da TRACT Contabilidade com o botão dourado CLIQUE em destaque no centro"
+    />
+    <meta itemprop="image" content="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/og-share.jpg" />
+
+    <!-- Twitter / X Social Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TRACT Contabilidade — Cartão Digital de Natal 3D" />
+    <meta
+      name="twitter:description"
+      content="Abra o envelope de Natal da TRACT Contabilidade e viva uma experiência natalina interativa em 3D com mensagem especial."
+    />
+    <meta name="twitter:image" content="https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/og-share.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="Envelope vermelho de Natal da TRACT Contabilidade com o botão dourado CLIQUE em destaque no centro"
+    />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TRACT Contabilidade — Cartão Digital de Natal 3D",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "All",
+        "inLanguage": "pt-BR",
+        "description": "Cartão digital de Natal interativo em 3D da TRACT Contabilidade com envelope realista, vórtice natalino, árvore iluminada e mensagem especial.",
+        "image": "https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/og-share.jpg",
+        "url": "https://ais-dev-osrunre3dkijklzgfwv5lm-815374379134.us-east1.run.app/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        }
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
@@ -58,6 +107,7 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-outline-style: solid;
       --tw-blur: initial;
       --tw-brightness: initial;
       --tw-contrast: initial;
@@ -421,6 +471,10 @@
     position: relative;
   }
 
+  .static {
+    position: static;
+  }
+
   .inset-0 {
     inset: 0;
   }
@@ -475,6 +529,10 @@
 
   .bottom-0 {
     bottom: 0;
+  }
+
+  .left-1 {
+    left: var(--spacing);
   }
 
   .left-1\/2 {
@@ -571,6 +629,10 @@
     margin-inline: auto;
   }
 
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+
   .mt-1\.5 {
     margin-top: calc(var(--spacing) * 1.5);
   }
@@ -607,8 +669,16 @@
     display: block;
   }
 
+  .contents {
+    display: contents;
+  }
+
   .flex {
     display: flex;
+  }
+
+  .grid {
+    display: grid;
   }
 
   .hidden {
@@ -617,6 +687,10 @@
 
   .inline {
     display: inline;
+  }
+
+  .inline-block {
+    display: inline-block;
   }
 
   .inline-flex {
@@ -739,8 +813,20 @@
     min-width: 44px;
   }
 
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+
   .shrink-0 {
     flex-shrink: 0;
+  }
+
+  .grow {
+    flex-grow: 1;
+  }
+
+  .border-collapse {
+    border-collapse: collapse;
   }
 
   .transform {
@@ -787,6 +873,10 @@
     gap: calc(var(--spacing) * 2);
   }
 
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+
   .gap-3\.5 {
     gap: calc(var(--spacing) * 3.5);
   }
@@ -797,6 +887,10 @@
 
   .overflow-visible {
     overflow: visible;
+  }
+
+  .rounded {
+    border-radius: .25rem;
   }
 
   .rounded-2xl {
@@ -868,6 +962,10 @@
     border-color: oklab(90.2801% -.00512168 .0972825 / .55);
   }
 
+  .border-white {
+    border-color: var(--color-white);
+  }
+
   .border-white\/20 {
     border-color: #fff3;
   }
@@ -918,6 +1016,10 @@
 
   .bg-\[\#D4AF37\] {
     background-color: #d4af37;
+  }
+
+  .bg-black {
+    background-color: var(--color-black);
   }
 
   .bg-black\/45 {
@@ -1009,6 +1111,10 @@
 
   .px-7 {
     padding-inline: calc(var(--spacing) * 7);
+  }
+
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
   }
 
   .py-2\.5 {
@@ -1125,6 +1231,10 @@
     text-wrap: balance;
   }
 
+  .text-wrap {
+    text-wrap: wrap;
+  }
+
   .whitespace-nowrap {
     white-space: nowrap;
   }
@@ -1174,6 +1284,10 @@
     font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
   }
 
+  .underline {
+    text-decoration-line: underline;
+  }
+
   .antialiased {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -1217,6 +1331,16 @@
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
+
+  .blur {
+    --tw-blur: blur(8px);
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+
   .blur-2xl {
     --tw-blur: blur(var(--blur-2xl));
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
@@ -1241,6 +1365,11 @@
 
   .grayscale {
     --tw-grayscale: grayscale(100%);
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+
+  .invert {
+    --tw-invert: invert(100%);
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
   }
 
@@ -1758,6 +1887,12 @@
   syntax: "*";
   inherits: false;
   initial-value: 0 0 #0000;
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
 }
 
 @property --tw-blur {
@@ -52387,7 +52522,11 @@ void main() {
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 						className: "font-editorial text-[28px] sm:text-[42px] md:text-[48px] font-semibold leading-[1.14] tracking-[0.01em] text-white [text-wrap:balance]",
-						style: { textShadow: "0 4px 24px rgba(4, 12, 28, 0.94), 0 1px 8px rgba(4, 12, 28, 0.85)" },
+						style: {
+							WebkitTextStroke: "2.6px rgba(6, 15, 30, 0.94)",
+							paintOrder: "stroke fill",
+							textShadow: "0 2px 0 rgba(5, 13, 28, 0.98), 0 4px 12px rgba(4, 11, 24, 0.98), 0 10px 28px rgba(3, 9, 20, 0.94), 0 0 20px rgba(4, 11, 24, 0.88)"
+						},
 						children: "A Tract Contabilidade te deseja um feliz natal!"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
